@@ -80,7 +80,7 @@ graph TD
     PM -->|Draft Spec| Spec[Technical_Specification.md]
     Spec --> Review{User Approves?}
     Review -->|No / Edit Spec| PM
-    Review -->|Yes / "Approved"| Eng[Full-Stack Engineer @engineer]
+    Review -->|Yes / Approved| Eng[Full-Stack Engineer @engineer]
     Eng -->|Generate Code| AppBuild[Build Directory]
     AppBuild --> QA[QA Engineer @qa]
     QA -->|Audit & Polish| CleanApp[Refined Build Directory]
